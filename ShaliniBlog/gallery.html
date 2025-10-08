@@ -1,0 +1,197 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Gallery - Shalini's Blog</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #fff0f5, #f8e6ff);
+  color: #333;
+}
+header {
+  background: #b833ff;
+  color: white;
+  padding: 30px 20px;
+  text-align: center;
+}
+nav {
+  display: flex;
+  justify-content: center;
+  background-color: #e9d8ff;
+  padding: 15px 0;
+  flex-wrap: wrap;
+}
+nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #444;
+  font-weight: bold;
+  transition: color 0.3s ease;
+}
+nav a:hover { color: #b833ff; }
+
+main {
+  padding: 20px;
+  text-align: center;
+}
+
+/* Filter buttons */
+.filter-buttons {
+  margin: 20px 0;
+}
+.filter-buttons button {
+  margin: 8px;
+  padding: 10px 18px;
+  border: none;
+  border-radius: 6px;
+  background: #b833ff;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+.filter-buttons button:hover {
+  background: #8a2be2;
+}
+
+/* Gallery sections */
+.gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+.gallery img {
+  width: 100%;
+  border-radius: 12px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.2);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.gallery img:hover {
+  transform: scale(1.05);
+  box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+}
+.hidden {
+  display: none;
+}
+
+/* Go Back */
+.go-back {
+  display: inline-block;
+  margin-top: 40px;
+  padding: 12px 20px;
+  background: #b833ff;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+.go-back:hover {
+  background: #8a2be2;
+}
+
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 40px;
+}
+</style>
+</head>
+<body>
+<header>
+  <h1>My Gallery</h1>
+  <p>A glimpse into my favorite moments & creations</p>
+</header>
+
+<nav>
+  <a href="blog.html" target="_blank">Home</a>
+  <a href="articles.html" target="_blank">Articles</a>
+  <a href="gallery.html" target="_blank">Gallery</a>
+  <a href="resume.html" target="_blank">Resume</a>
+</nav>
+
+<main>
+  <h2>📸 Photo Gallery</h2>
+
+  <!-- Filter Buttons -->
+  <div class="filter-buttons">
+    <button onclick="showGallery('childhood')">🌸 Childhood</button>
+    <button onclick="showGallery('friends')">👭 Friends</button>
+    <button onclick="showGallery('family')">🏡 Family</button>
+    <button onclick="showGallery('present')">✨ Present</button>
+    <button onclick="showGallery('all')">Show All</button>
+  </div>
+
+  <!-- Childhood Section -->
+  <div id="childhood" class="gallery section">
+    <img src="c1.jpg" alt="Childhood Image 1">
+    <img src="c2.jpg" alt="Childhood Image 2">
+    <img src="c3.jpg" alt="Childhood Image 3">
+    <img src="c4.jpg" alt="Childhood Image 4">
+    <img src="c5.jpg" alt="Childhood Image 5">
+    <img src="c6.jpg" alt="Childhood Image 6">
+    <img src="c7.jpg" alt="Childhood Image 7">
+    <img src="c8.jpg" alt="Childhood Image 8">
+    <img src="c9.jpg" alt="Childhood Image 9">
+    <img src="c10.jpg" alt="Childhood Image 9">
+    <img src="c11.jpg" alt="Childhood Image 9">
+  </div>
+
+  <!-- Friends Section -->
+  <div id="friends" class="gallery section hidden">
+    <img src="f1.jpg" alt="Friends Image 1">
+    <img src="f2.jpg" alt="Friends Image 2">
+    <img src="f3.jpg" alt="Friends Image 3">
+    <img src="f4.jpg" alt="Friends Image 4">
+    <img src="f5.jpg" alt="Friends Image 5">
+    <img src="f6.jpg" alt="Friends Image 6">
+    <img src="f7.jpg" alt="Friends Image 7">
+    <img src="f8.jpg" alt="Friends Image 8">
+    <img src="f9.jpg" alt="Friends Image 9">
+   
+  </div>
+
+  <!-- Family Section -->
+  <div id="family" class="gallery section hidden">
+    <img src="fa1.jpg" alt="Family Image 1">
+    <img src="fa2.jpg" alt="Family Image 2">
+    <img src="famil3.jpg" alt="Family Image 3">
+  </div>
+
+  <!-- Present Section -->
+  <div id="present" class="gallery section hidden">
+    <img src="present1.jpg" alt="Present Image 1">
+    <img src="present2.jpg" alt="Present Image 2">
+    <img src="present3.jpg" alt="Present Image 3">
+  </div>
+
+  <!-- Go Back Button -->
+  <a href="blog.html" target="_blank" class="go-back">⬅ Go Back to Blog</a>
+</main>
+
+<footer>
+  <p>&copy; 2025 Shalini’s Blog | Made with 💜 and creativity</p>
+</footer>
+
+<script>
+function showGallery(section) {
+  // Hide all sections
+  let sections = document.querySelectorAll('.section');
+  sections.forEach(s => s.classList.add('hidden'));
+
+  // Show the selected section
+  if (section === 'all') {
+    sections.forEach(s => s.classList.remove('hidden'));
+  } else {
+    document.getElementById(section).classList.remove('hidden');
+  }
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Grand Articles</title>
+<style>
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  background: linear-gradient(to right, #fff0f6, #f0f4ff);
+  color: #333;
+}
+header {
+  background: #6a0dad;
+  color: white;
+  padding: 40px 20px;
+  text-align: center;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+}
+header h1 {
+  font-size: 2.5rem;
+  margin: 10px 0 5px;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 0 20px;
+}
+.grand-article {
+  background: white;
+  padding: 30px;
+  margin-bottom: 30px;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+  transition: transform 0.3s, box-shadow 0.3s;
+}
+.grand-article:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(106, 13, 173, 0.25);
+}
+.grand-article h3 {
+  font-size: 1.6rem;
+  color: #6a0dad;
+}
+.article-meta {
+  font-size: 0.9rem;
+  color: #888;
+  margin-bottom: 15px;
+}
+.highlight { color: #d63384; font-weight: bold; }
+blockquote {
+  background: #f9f0ff;
+  border-left: 5px solid #6a0dad;
+  padding: 12px 16px;
+  margin: 20px 0;
+  font-style: italic;
+  color: #444;
+  border-radius: 6px;
+}
+figure img {
+  max-width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 6px 16px rgba(0,0,0,0.2);
+  transition: transform 0.3s;
+}
+figure img:hover { transform: scale(1.03); }
+footer {
+  background: #222;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 30px;
+}
+nav {
+  display: flex; justify-content: center;
+  background-color: #e9d8ff; padding: 15px 0;
+  flex-wrap: wrap;
+}
+nav a {
+  margin: 0 15px; text-decoration: none;
+  color: #444; font-weight: bold;
+  transition: color 0.3s ease;
+}
+nav a:hover { color: #6a0dad; }
+</style>
+</head>
+<body>
+<header>
+  <h1>Grand Articles</h1>
+  <p>In-depth thoughts on Technology & Web Trends</p>
+</header>
+
+<nav>
+  <a href="blog.html" target="_blank">Home</a>
+  <a href="articles.html" target="_blank">Articles</a>
+  <a href="gallery.html" target="_blank">Gallery</a>
+  <a href="resume.html" target="_blank">Resume</a>
+</nav>
+
+<main>
+  <article class="grand-article">
+    <h3>AI in Modern Life</h3>
+    <div class="article-meta">Future • Innovation • Ethics</div>
+    <p>Artificial Intelligence (<span class="highlight">AI</span>) is revolutionizing how we live —
+    from smart assistants like Alexa to self-driving cars.</p>
+    <p>In healthcare, AI is enabling faster diagnoses, while in education it powers adaptive
+    platforms that personalize learning for every student.</p>
+    <blockquote>"With great power comes great responsibility — AI must be developed ethically."</blockquote>
+    <p>However, AI raises ethical concerns: privacy, job loss, and algorithmic bias. We must innovate responsibly.</p>
+    <figure>
+      <img src="ai.jpg" alt="AI Concept">
+      <figcaption>An artistic concept of AI integration</figcaption>
+    </figure>
+  </article>
+
+  <article class="grand-article">
+    <h3>Web Development Trends</h3>
+    <div class="article-meta">Modern Web • Responsive • Accessible</div>
+    <p>Today’s web is fast, responsive, and user-focused. One major trend is  
+    <span class="highlight">Progressive Web Apps (PWAs)</span> —  
+    apps that combine the best of web and mobile experiences.</p>
+    <p>Developers now prioritize <span class="highlight">semantic HTML</span> and  
+    <span class="highlight">accessibility</span>, ensuring inclusivity for all users.</p>
+    <p>With <span class="highlight">AI-powered tools</span>, even non-programmers can build  
+    fully functional apps, democratizing software creation worldwide.</p>
+    <figure>
+      <img src="wd.jpg" alt="Web Development">
+      <figcaption>A concept of web development integration</figcaption>
+    </figure>
+  </article>
+</main>
+
+<footer>
+  <p>&copy; 2025 My Creative Blog | Built with 💡 and passion</p>
+</footer>
+</body>
+</html>
